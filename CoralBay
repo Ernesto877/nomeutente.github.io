@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Casa a Menton — Prenota</title>
+  <meta name="description" content="Bellissimo appartamento a Menton — vicino al mare. Prenota su Airbnb." />
+  <style>
+    :root{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.4;color:#222}
+    body{margin:0;background:#fafafa}
+    .container{max-width:1000px;margin:0 auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{font-weight:700;font-size:1.2rem}
+    .hero{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+    .gallery{display:flex;gap:8px;flex-wrap:wrap}
+    .gallery img{width:calc(50% - 4px);height:200px;object-fit:cover;border-radius:8px}
+    .card{background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+    .primary{background:#0b76ef;color:#fff}
+    footer{margin-top:20px;font-size:.9rem;color:#666}
+    @media (max-width:800px){.grid{grid-template-columns:1fr}.gallery img{width:100%;height:160px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Coral Bay</div>
+      <nav style="margin-left:auto;font-size:.95rem">
+        <a href="#info">Info</a> · <a href="#foto">Foto</a> · <a href="#contatti">Contatti</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="card grid" id="info">
+        <div>
+          <h1>Accogliente appartamento a Menton</h1>
+          <p>2 camere · 1 bagno · vista mare · centro a 5 min a piedi</p>
+          <p>Benvenuti a Coral Bay: appartamento luminoso, cucina attrezzata e Wi-Fi. Perfetto per coppie o famiglie.</p>
+          <h3>Servizi principali</h3>
+          <ul>
+            <li>A/C, Wi-Fi, cucina completa</li>
+            <li>Check-in flessibile</li>
+            <li>Fornito di biancheria</li>
+          </ul>
+
+          <h3 id="foto">Galleria</h3>
+          <div class="gallery">
+            <img src="https://via.placeholder.com/800x600?text=Salotto" alt="Salotto">
+            <img src="https://via.placeholder.com/800x600?text=Camera" alt="Camera">
+            <img src="https://via.placeholder.com/800x600?text=Cucina" alt="Cucina">
+            <img src="https://via.placeholder.com/800x600?text=Vista" alt="Vista">
+          </div>
+
+          <h3 style="margin-top:12px">Dove siamo</h3>
+          <p>Indirizzo a Menton — vicino a spiagge e ristoranti.</p>
+
+          <p style="margin-top:14px">
+            <a class="btn primary" href="https://www.airbnb.com/rooms/IL_TUO_LINK" target="_blank" rel="noopener">Controlla disponibilità su Airbnb</a>
+            <a class="btn" href="#contatti">Contattami</a>
+          </p>
+        </div>
+
+        <aside>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div class="card">
+              <strong>Prezzo indicativo</strong>
+              <p>da €70 / notte</p>
+            </div>
+            <div class="card">
+              <strong>Servizi</strong>
+              <p>Wi-Fi · Cucina · Lavatrice · Aria condizionata</p>
+            </div>
+            <div class="card" id="contatti">
+              <strong>Contatti</strong>
+              <p>Email: tuonome@example.com</p>
+              <p>Tel: +33 6 00 00 00 00</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Coral Bay — Alloggi a Menton
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
